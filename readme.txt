@@ -1,3 +1,2 @@
-Its dec2026 batch
-hghjh
-jgcjfj
+Welcome to github
+
